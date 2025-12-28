@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except these files
+!requirements.txt
+!Dockerfile
+!docker-compose.yml
+!.dockerignore
+!app/
+!app/**
